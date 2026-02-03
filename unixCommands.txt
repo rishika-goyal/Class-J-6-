@@ -1,0 +1,27 @@
+// UNIX COMMANDS --- 
+
+pwd
+ls
+ls -l
+ls -a
+find
+man
+mkdir
+chmod
+cd filename
+cat
+echo
+grep
+chown
+rm
+touch
+less
+rmdir
+
+
+
+//
+pwd     # current directory
+ls      # list files
+date    # date & time
+whoami  # current user

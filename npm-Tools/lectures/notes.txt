@@ -1,0 +1,20 @@
+1. NPM INIT 
+means --> help to make a package.json file 
+package.json contains all dependencies using in our project.. 
+we can say if package.json is created then our project is created.!!
+
+
+2. NPM SCRIPTS
+npm run scriptName(made by you)
+npm start--> npm start mein run nhi use krte kyunki start ek special keyword haii, start k alava aur koiiii script hum define krte hn toh hum npm run aur voh script name hmne use krna pdega !!!!
+
+
+3. NPM PACKAGES 
+
+NODEMON---->
+npm install -g nodemon (for globally installed)
+npm i nodemon --save-dev (for dev dependencies)
+npm i nodemon (for normal dependencies)
+npm uninstall nodemon (for uninstall)
+
+
